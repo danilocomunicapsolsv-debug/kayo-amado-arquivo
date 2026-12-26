@@ -1,0 +1,546 @@
+{
+  "totais": {
+    "posts": 3134,
+    "fotos": 1288,
+    "videos": 319,
+    "arquivos": 1607,
+    "bytes_midia": 2286363551,
+    "posts_com_texto": 2963,
+    "posts_com_midia": 1606,
+    "posts_com_links": 305,
+    "links_externos": 333,
+    "atores_distintos": 157,
+    "periodo_inicio": "2014-07-01T00:05:56.000-03:00",
+    "periodo_fim": "2020-12-31T23:03:06.000-03:00",
+    "meses_com_post": 78,
+    "meses_totais": 78,
+    "meses_sem_post": []
+  },
+  "por_ano": [
+    {
+      "ano": "2014",
+      "posts": 138,
+      "fotos": 35,
+      "videos": 0,
+      "arquivos": 35
+    },
+    {
+      "ano": "2015",
+      "posts": 334,
+      "fotos": 77,
+      "videos": 40,
+      "arquivos": 117
+    },
+    {
+      "ano": "2016",
+      "posts": 968,
+      "fotos": 296,
+      "videos": 70,
+      "arquivos": 366
+    },
+    {
+      "ano": "2017",
+      "posts": 569,
+      "fotos": 254,
+      "videos": 37,
+      "arquivos": 291
+    },
+    {
+      "ano": "2018",
+      "posts": 436,
+      "fotos": 256,
+      "videos": 70,
+      "arquivos": 326
+    },
+    {
+      "ano": "2019",
+      "posts": 211,
+      "fotos": 118,
+      "videos": 22,
+      "arquivos": 140
+    },
+    {
+      "ano": "2020",
+      "posts": 478,
+      "fotos": 252,
+      "videos": 80,
+      "arquivos": 332
+    }
+  ],
+  "por_mes": [
+    {
+      "mes": "2014-07",
+      "posts": 25
+    },
+    {
+      "mes": "2014-08",
+      "posts": 22
+    },
+    {
+      "mes": "2014-09",
+      "posts": 29
+    },
+    {
+      "mes": "2014-10",
+      "posts": 54
+    },
+    {
+      "mes": "2014-11",
+      "posts": 1
+    },
+    {
+      "mes": "2014-12",
+      "posts": 7
+    },
+    {
+      "mes": "2015-01",
+      "posts": 11
+    },
+    {
+      "mes": "2015-02",
+      "posts": 23
+    },
+    {
+      "mes": "2015-03",
+      "posts": 26
+    },
+    {
+      "mes": "2015-04",
+      "posts": 24
+    },
+    {
+      "mes": "2015-05",
+      "posts": 81
+    },
+    {
+      "mes": "2015-06",
+      "posts": 34
+    },
+    {
+      "mes": "2015-07",
+      "posts": 15
+    },
+    {
+      "mes": "2015-08",
+      "posts": 32
+    },
+    {
+      "mes": "2015-09",
+      "posts": 38
+    },
+    {
+      "mes": "2015-10",
+      "posts": 14
+    },
+    {
+      "mes": "2015-11",
+      "posts": 17
+    },
+    {
+      "mes": "2015-12",
+      "posts": 19
+    },
+    {
+      "mes": "2016-01",
+      "posts": 32
+    },
+    {
+      "mes": "2016-02",
+      "posts": 42
+    },
+    {
+      "mes": "2016-03",
+      "posts": 81
+    },
+    {
+      "mes": "2016-04",
+      "posts": 66
+    },
+    {
+      "mes": "2016-05",
+      "posts": 66
+    },
+    {
+      "mes": "2016-06",
+      "posts": 86
+    },
+    {
+      "mes": "2016-07",
+      "posts": 75
+    },
+    {
+      "mes": "2016-08",
+      "posts": 89
+    },
+    {
+      "mes": "2016-09",
+      "posts": 240
+    },
+    {
+      "mes": "2016-10",
+      "posts": 108
+    },
+    {
+      "mes": "2016-11",
+      "posts": 44
+    },
+    {
+      "mes": "2016-12",
+      "posts": 39
+    },
+    {
+      "mes": "2017-01",
+      "posts": 38
+    },
+    {
+      "mes": "2017-02",
+      "posts": 56
+    },
+    {
+      "mes": "2017-03",
+      "posts": 41
+    },
+    {
+      "mes": "2017-04",
+      "posts": 42
+    },
+    {
+      "mes": "2017-05",
+      "posts": 44
+    },
+    {
+      "mes": "2017-06",
+      "posts": 49
+    },
+    {
+      "mes": "2017-07",
+      "posts": 63
+    },
+    {
+      "mes": "2017-08",
+      "posts": 43
+    },
+    {
+      "mes": "2017-09",
+      "posts": 44
+    },
+    {
+      "mes": "2017-10",
+      "posts": 64
+    },
+    {
+      "mes": "2017-11",
+      "posts": 38
+    },
+    {
+      "mes": "2017-12",
+      "posts": 47
+    },
+    {
+      "mes": "2018-01",
+      "posts": 45
+    },
+    {
+      "mes": "2018-02",
+      "posts": 37
+    },
+    {
+      "mes": "2018-03",
+      "posts": 26
+    },
+    {
+      "mes": "2018-04",
+      "posts": 38
+    },
+    {
+      "mes": "2018-05",
+      "posts": 25
+    },
+    {
+      "mes": "2018-06",
+      "posts": 31
+    },
+    {
+      "mes": "2018-07",
+      "posts": 30
+    },
+    {
+      "mes": "2018-08",
+      "posts": 59
+    },
+    {
+      "mes": "2018-09",
+      "posts": 84
+    },
+    {
+      "mes": "2018-10",
+      "posts": 38
+    },
+    {
+      "mes": "2018-11",
+      "posts": 12
+    },
+    {
+      "mes": "2018-12",
+      "posts": 11
+    },
+    {
+      "mes": "2019-01",
+      "posts": 12
+    },
+    {
+      "mes": "2019-02",
+      "posts": 16
+    },
+    {
+      "mes": "2019-03",
+      "posts": 8
+    },
+    {
+      "mes": "2019-04",
+      "posts": 16
+    },
+    {
+      "mes": "2019-05",
+      "posts": 12
+    },
+    {
+      "mes": "2019-06",
+      "posts": 13
+    },
+    {
+      "mes": "2019-07",
+      "posts": 13
+    },
+    {
+      "mes": "2019-08",
+      "posts": 31
+    },
+    {
+      "mes": "2019-09",
+      "posts": 24
+    },
+    {
+      "mes": "2019-10",
+      "posts": 24
+    },
+    {
+      "mes": "2019-11",
+      "posts": 21
+    },
+    {
+      "mes": "2019-12",
+      "posts": 21
+    },
+    {
+      "mes": "2020-01",
+      "posts": 17
+    },
+    {
+      "mes": "2020-02",
+      "posts": 21
+    },
+    {
+      "mes": "2020-03",
+      "posts": 22
+    },
+    {
+      "mes": "2020-04",
+      "posts": 28
+    },
+    {
+      "mes": "2020-05",
+      "posts": 27
+    },
+    {
+      "mes": "2020-06",
+      "posts": 11
+    },
+    {
+      "mes": "2020-07",
+      "posts": 33
+    },
+    {
+      "mes": "2020-08",
+      "posts": 49
+    },
+    {
+      "mes": "2020-09",
+      "posts": 61
+    },
+    {
+      "mes": "2020-10",
+      "posts": 65
+    },
+    {
+      "mes": "2020-11",
+      "posts": 116
+    },
+    {
+      "mes": "2020-12",
+      "posts": 28
+    }
+  ],
+  "temas": [
+    {
+      "id": "politica-eleicoes",
+      "nome": "Política e Eleições",
+      "descricao": "Campanhas, candidaturas, partidos, eleições, debates e personagens políticos.",
+      "contagem": 1248
+    },
+    {
+      "id": "sao-vicente-cidade",
+      "nome": "São Vicente e Cidade",
+      "descricao": "Referências a São Vicente, à cidade, à prefeitura e à vida municipal.",
+      "contagem": 1197
+    },
+    {
+      "id": "baixada-santista-regiao",
+      "nome": "Baixada Santista e Região",
+      "descricao": "Contexto regional e nacional: Baixada Santista, Santos, Cubatão, São Paulo, Brasil.",
+      "contagem": 457
+    },
+    {
+      "id": "juventude-familia-comunidade",
+      "nome": "Juventude, Família e Comunidade",
+      "descricao": "Jovens, crianças, idosos, mulheres, moradores, bairros e participação comunitária.",
+      "contagem": 477
+    },
+    {
+      "id": "economia-trabalho-emprego",
+      "nome": "Economia, Trabalho e Emprego",
+      "descricao": "Emprego, trabalho, economia, empresas, comércio, renda e empreendedorismo.",
+      "contagem": 339
+    },
+    {
+      "id": "cultura-arte-esporte-lazer",
+      "nome": "Cultura, Arte, Esporte e Lazer",
+      "descricao": "Cultura, música, arte, eventos, patrimônio, esporte, futebol e praças.",
+      "contagem": 311
+    },
+    {
+      "id": "meio-ambiente-sustentabilidade",
+      "nome": "Meio Ambiente e Sustentabilidade",
+      "descricao": "Meio ambiente, coleta de lixo, reciclagem, drenagem, enchentes, praias e orla (exclui a sigla partidária 'Rede Sustentabilidade').",
+      "contagem": 158
+    },
+    {
+      "id": "educacao",
+      "nome": "Educação",
+      "descricao": "Escolas, creches, professores, alunos, universidades e ensino.",
+      "contagem": 245
+    },
+    {
+      "id": "transparencia-gestao",
+      "nome": "Transparência e Gestão Pública",
+      "descricao": "Transparência, orçamento, Câmara, vereadores, corrupção e prestação de contas.",
+      "contagem": 401
+    },
+    {
+      "id": "saude",
+      "nome": "Saúde",
+      "descricao": "Saúde pública, UPA, UBS, hospitais, profissionais e vacinação.",
+      "contagem": 108
+    },
+    {
+      "id": "mobilidade-transporte",
+      "nome": "Mobilidade e Transporte",
+      "descricao": "Transporte público, ônibus, trem, trânsito, pontes, asfalto e pavimentação.",
+      "contagem": 155
+    },
+    {
+      "id": "seguranca",
+      "nome": "Segurança",
+      "descricao": "Segurança pública, polícia, guarda municipal, crime e iluminação pública.",
+      "contagem": 74
+    }
+  ],
+  "regioes": [
+    {
+      "id": "area-continental",
+      "nome": "Área Continental",
+      "contagem": 83
+    },
+    {
+      "id": "centro-centropolis",
+      "nome": "Centro / Centrópolis",
+      "contagem": 65
+    },
+    {
+      "id": "barreiros",
+      "nome": "Barreiros / Ponte dos Barreiros",
+      "contagem": 45
+    },
+    {
+      "id": "praia-orla",
+      "nome": "Praia / Orla",
+      "contagem": 48
+    },
+    {
+      "id": "santa-cecilia",
+      "nome": "Santa Cecília",
+      "contagem": 30
+    },
+    {
+      "id": "humaita",
+      "nome": "Humaitá",
+      "contagem": 27
+    },
+    {
+      "id": "rio-branco",
+      "nome": "Rio Branco",
+      "contagem": 27
+    },
+    {
+      "id": "parque-das-bandeiras",
+      "nome": "Parque das Bandeiras",
+      "contagem": 13
+    },
+    {
+      "id": "vila-ema",
+      "nome": "Vila Ema",
+      "contagem": 10
+    },
+    {
+      "id": "ilha-porchat",
+      "nome": "Ilha Porchat",
+      "contagem": 7
+    },
+    {
+      "id": "cidade-nautica",
+      "nome": "Cidade Náutica",
+      "contagem": 7
+    },
+    {
+      "id": "samarita",
+      "nome": "Samaritá",
+      "contagem": 5
+    },
+    {
+      "id": "boa-vista",
+      "nome": "Boa Vista",
+      "contagem": 2
+    },
+    {
+      "id": "jose-menino",
+      "nome": "José Menino",
+      "contagem": 1
+    },
+    {
+      "id": "japones",
+      "nome": "Japonês",
+      "contagem": 0
+    },
+    {
+      "id": "esplanada-dos-bananas",
+      "nome": "Esplanada dos Bananas",
+      "contagem": 0
+    },
+    {
+      "id": "mar-pequeno",
+      "nome": "Mar Pequeno",
+      "contagem": 1
+    }
+  ],
+  "gerado_em": "2026-12-26T14:31:35.213233+00:00"
+}

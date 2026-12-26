@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Arquivo pesquisável das publicações públicas de Kayo Amado no Facebook entre 01/07/2014 e 31/12/2020, com fotos, vídeos e links.">
+  <title>Kayo Amado — Arquivo de Publicações (2014–2020)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23132524'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23ff9585'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-topo">
+        <span class="pill">Arquivo público · Facebook do Kayo Amado</span>
+        <span class="pill pill-credito">Site desenvolvido por Danilo Tavares · @danilotavaressol</span>
+      </div>
+      <h1>Kayo Amado <span class="hero-soft">antes de ser Prefeito</span></h1>
+      <p class="hero-sub">Todas as publicações públicas do perfil entre <strong>1º de julho de 2014</strong> e <strong>31 de dezembro de 2020</strong> (fuso America/Sao_Paulo, −03:00), com texto integral, fotos, vídeos, links e metadados.</p>
+      <p class="hero-meta" id="hero-meta">Carregando acervo…</p>
+    </header>
+
+    <section class="panel acervo" aria-labelledby="titulo-acervo">
+      <details open>
+        <summary id="titulo-acervo"><span>Visão geral do acervo e organização semântica</span><span class="summary-cue" aria-hidden="true"></span></summary>
+        <div class="acervo-body">
+          <div class="kpi-strip" id="kpi-strip" aria-label="Totais do banco de dados"></div>
+
+          <p class="nota-metodo" id="nota-metodo"></p>
+
+          <div class="tabelas-grid">
+            <div class="table-card">
+              <h3>Totais por ano</h3>
+              <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="cap-tabela-anos">
+                <table id="tabela-anos">
+                  <caption id="cap-tabela-anos" class="visually-hidden">Publicações e arquivos de mídia por ano</caption>
+                  <thead><tr><th scope="col">Ano</th><th scope="col">Publicações</th><th scope="col">Fotos</th><th scope="col">Vídeos</th><th scope="col">Arquivos</th></tr></thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="table-card">
+              <h3>Temas do banco <span class="h3-hint">clique para filtrar</span></h3>
+              <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="cap-tabela-temas">
+                <table id="tabela-temas">
+                  <caption id="cap-tabela-temas" class="visually-hidden">Temas pré-definidos e número de publicações em cada um</caption>
+                  <thead><tr><th scope="col">Tema</th><th scope="col">Critério</th><th scope="col">Posts</th></tr></thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="table-card">
+              <h3>Bairros e regiões de São Vicente <span class="h3-hint">clique para filtrar</span></h3>
+              <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="cap-tabela-regioes">
+                <table id="tabela-regioes">
+                  <caption id="cap-tabela-regioes" class="visually-hidden">Bairros e regiões e número de publicações que os mencionam</caption>
+                  <thead><tr><th scope="col">Bairro / Região</th><th scope="col">Posts</th></tr></thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <search>
+      <form id="form-busca" class="panel busca" action="#" method="GET" aria-labelledby="titulo-busca">
+        <h2 id="titulo-busca">Pesquisar publicações</h2>
+
+        <div class="busca-linha">
+          <div class="field field-grow">
+            <label for="q">Palavras-chave</label>
+            <input id="q" name="q" type="search" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="Ex.: saúde bairro Ou educação">
+            <small id="q-help" class="hint">Separe palavras por espaço; use "aspas" para frase exata. A busca ignora acentos e maiúsculas.</small>
+          </div>
+          <fieldset class="field field-op">
+            <legend>Operador entre palavras</legend>
+            <div class="segmented">
+              <input type="radio" id="op-palavras-and" name="op_palavras" value="AND" checked>
+              <label for="op-palavras-and">E</label>
+              <input type="radio" id="op-palavras-or" name="op_palavras" value="OR">
+              <label for="op-palavras-or">Ou</label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="busca-linha">
+          <fieldset class="field">
+            <legend>Data · Dia</legend>
+            <select id="dia" name="dia"><option value="">Todos</option></select>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Data · Mês</legend>
+            <select id="mes" name="mes">
+              <option value="">Todos</option>
+              <option value="1">Janeiro</option><option value="2">Fevereiro</option>
+              <option value="3">Março</option><option value="4">Abril</option>
+              <option value="5">Maio</option><option value="6">Junho</option>
+              <option value="7">Julho</option><option value="8">Agosto</option>
+              <option value="9">Setembro</option><option value="10">Outubro</option>
+              <option value="11">Novembro</option><option value="12">Dezembro</option>
+            </select>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Data · Ano</legend>
+            <select id="ano" name="ano"><option value="">Todos</option></select>
+          </fieldset>
+        </div>
+
+        <fieldset class="field">
+          <legend>Temas pré-definidos</legend>
+          <div class="chips" id="chips-temas"></div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Bairros / Regiões</legend>
+          <div class="chips" id="chips-regioes"></div>
+        </fieldset>
+
+        <div class="busca-linha busca-acoes">
+          <fieldset class="field field-op">
+            <legend>Entre temas e regiões</legend>
+            <div class="segmented">
+              <input type="radio" id="op-temas-and" name="op_temas" value="AND" checked>
+              <label for="op-temas-and">E</label>
+              <input type="radio" id="op-temas-or" name="op_temas" value="OR">
+              <label for="op-temas-or">Ou</label>
+            </div>
+          </fieldset>
+          <div class="botoes-forma">
+            <button type="submit" class="btn btn-primary">Pesquisar</button>
+            <button type="button" id="limpar" class="btn btn-secondary">Limpar filtros</button>
+          </div>
+        </div>
+      </form>
+    </search>
+
+    <section class="resultados" id="resultados" aria-labelledby="titulo-resultados">
+      <div class="resultados-barra">
+        <h2 id="titulo-resultados">Publicações</h2>
+        <p id="resultado-status" role="status" aria-live="polite">Carregando índice…</p>
+        <div class="resultados-controles">
+          <label for="ordem" class="visually-hidden">Ordenar publicações</label>
+          <select id="ordem" class="select-compact">
+            <option value="desc">Mais recentes primeiro</option>
+            <option value="asc">Mais antigos primeiro</option>
+          </select>
+          <button type="button" id="exportar-jsonl" class="btn btn-ghost">Exportar JSONL</button>
+          <button type="button" id="exportar-csv" class="btn btn-ghost">Exportar CSV</button>
+        </div>
+      </div>
+
+      <p class="aviso-midia" id="aviso-midia" hidden></p>
+
+      <div id="lista" class="cards"></div>
+
+      <div id="vazio" class="empty-state" hidden>
+        <svg viewBox="0 0 120 100" width="120" height="100" aria-hidden="true">
+          <path d="M24 78 L52 20 L78 78 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M40 58 H64" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="88" cy="30" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+        <h3>Nenhuma publicação encontrada</h3>
+        <p>Tente remover alguma palavra-chave, trocar o operador E por Ou ou ampliar o filtro de data.</p>
+        <button type="button" id="vazio-limpar" class="btn btn-secondary">Limpar filtros</button>
+      </div>
+
+      <div class="paginacao">
+        <button type="button" id="carregar-mais" class="btn btn-primary" hidden>Carregar mais publicações</button>
+      </div>
+    </section>
+
+    <footer class="rodape">
+      <p>Fonte: arquivo público de <a href="https://www.facebook.com/kayoamado" target="_blank" rel="noopener noreferrer">facebook.com/kayoamado</a> · 3.134 publicações · 1.607 arquivos de mídia.</p>
+      <p>Temas e regiões são classificações derivadas por regras de palavras-chave sobre o texto integral, não metadados originais do Facebook. Os arquivos de mídia são hospedados no Google Drive e mantêm o nome <code>KayoAmado_Facebook_DD_MM_AAAA[_NN]</code> no download.</p>
+    </footer>
+  </div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
