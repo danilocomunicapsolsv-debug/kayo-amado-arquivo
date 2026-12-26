@@ -1,4 +1,18 @@
 /* Arquivo pesquisável Kayo Amado — JS puro, sem dependências externas. */
+function abrirLinkFacebook(event, url) {
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  if (!isMobile || !url) return;
+
+  event.preventDefault();
+  const appUrl = `fb://facewebmodal/f?href=${encodeURIComponent(url)}`;
+  
+  window.location.href = appUrl;
+
+  setTimeout(() => {
+    window.open(url, '_blank', 'noopener,noreferrer');
+  }, 1500);
+}
+
 (() => {
   'use strict';
 
@@ -283,6 +297,7 @@
     if (post.permalink_url) {
       const a = el('a', 'btn-acao', 'Abrir publicação ↗');
       a.href = post.permalink_url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      a.addEventListener('click', (event) => abrirLinkFacebook(event, post.permalink_url));
       acoes.append(a);
     }
     const painelFotos = montarPainelMidia(post, 'photo');
