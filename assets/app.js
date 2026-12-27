@@ -398,12 +398,14 @@ function abrirLinkFacebook(event, url) {
     }
   }
 
+  const VERSAO_DADOS = '20261227a';
+
   async function carregarDados() {
     if (window.__KAYO_DADOS__) return window.__KAYO_DADOS__;
     const [statsRes, idxRes, idsRes] = await Promise.all([
-      fetch('dados/estatisticas.json'),
-      fetch('dados/posts-index.json'),
-      fetch('dados/midia-drive-ids.json').catch(() => null)
+      fetch(`dados/estatisticas.json?v=${VERSAO_DADOS}`, { cache: 'no-store' }),
+      fetch(`dados/posts-index.json?v=${VERSAO_DADOS}`, { cache: 'no-store' }),
+      fetch(`dados/midia-drive-ids.json?v=${VERSAO_DADOS}`, { cache: 'no-store' }).catch(() => null)
     ]);
     if (!statsRes.ok || !idxRes.ok) throw new Error('Não foi possível carregar os dados do acervo');
     return {
