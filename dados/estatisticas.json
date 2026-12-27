@@ -462,8 +462,8 @@
       "contagem": 83
     },
     {
-      "id": "centro-centropolis",
-      "nome": "Centro / Centrópolis",
+      "id": "centro",
+      "nome": "Centro",
       "contagem": 65
     },
     {
@@ -527,14 +527,9 @@
       "contagem": 1
     },
     {
-      "id": "japones",
-      "nome": "Japonês",
-      "contagem": 0
-    },
-    {
-      "id": "esplanada-dos-bananas",
-      "nome": "Esplanada dos Bananas",
-      "contagem": 0
+      "id": "esplanada-dos-barreiros",
+      "nome": "Esplanada dos Barreiros",
+      "contagem": 9
     },
     {
       "id": "mar-pequeno",
@@ -542,5 +537,5 @@
       "contagem": 1
     }
   ],
-  "gerado_em": "2026-12-26T14:31:35.213233+00:00"
+  "gerado_em": "2026-12-27T01:22:12.137592+00:00"
 }
